@@ -1,5 +1,5 @@
 # A simple toy FTL to explore write amplification.
-
+```
 $ python3 gc.py -h
 usage: gc.py [-h] blocks op_blocks pages_per_block sim_type sim_time
 
@@ -14,9 +14,10 @@ positional arguments:
 
 options:
   -h, --help       show this help message and exit
-
+```
 Estimating random write WA with a "7% OP" configuration:
 
+```
 $ python3 gc.py 80 12 64 0 20
 Interval host writes: 739686, Induced internal writes 2257355, WA = 4.05
 Interval host writes: 739603, Induced internal writes 2302189, WA = 4.11
@@ -38,9 +39,9 @@ Interval host writes: 733790, Induced internal writes 2279907, WA = 4.11
 Interval host writes: 727851, Induced internal writes 2262484, WA = 4.11
 Interval host writes: 737640, Induced internal writes 2293465, WA = 4.11
 Interval host writes: 729118, Induced internal writes 2266604, WA = 4.11
-
+```
 Estimateing sequential WA with a "7% OP" configuration:
-
+```
 $ python3 gc.py 80 12 64 1 20
 Interval host writes: 2827199, Induced internal writes 0, WA = 1.00
 Interval host writes: 2886551, Induced internal writes 0, WA = 1.00
@@ -62,3 +63,4 @@ Interval host writes: 2797570, Induced internal writes 0, WA = 1.00
 Interval host writes: 2831723, Induced internal writes 0, WA = 1.00
 Interval host writes: 2762334, Induced internal writes 0, WA = 1.00
 Interval host writes: 2835690, Induced internal writes 0, WA = 1.00
+```
